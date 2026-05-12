@@ -2,6 +2,8 @@
 
 A classic 3×3 tic-tac-toe game built with [React](https://react.dev/) and [Vite](https://vite.dev/).
 
+<img width="489" height="409" alt="Screenshot 2026-05-12 at 11 00 57 PM" src="https://github.com/user-attachments/assets/2d0b4ce4-1868-4dcc-a175-1be4025f6026" />
+
 ## Features
 
 - Two players on one device: **X** and **O** alternate turns
