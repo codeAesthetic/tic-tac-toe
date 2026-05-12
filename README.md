@@ -1,18 +1,51 @@
-# React + Vite
+# Tic Tac Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A classic 3×3 tic-tac-toe game built with [React](https://react.dev/) and [Vite](https://vite.dev/).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Two players on one device: **X** and **O** alternate turns
+- **Win detection** for all eight winning lines (rows, columns, diagonals)
+- **Draw** when the board is full with no winner
+- **Status** message for current turn, winner, or draw
+- **Reset** button to start a new game
 
-## React Compiler
+## Project structure
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- `src/App.jsx` — mounts the game UI
+- `src/components/game.tsx` — board, cells, status, and reset control
+- `src/hooks/useTicTacToe.tsx` — game state, move handling, winner/draw logic, status text
 
-Note: This will impact Vite dev & build performances.
+## Getting started
 
-## Expanding the ESLint configuration
+**Prerequisites:** Node.js (version compatible with your Vite/React setup)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the dev server (with HMR):
+
+```bash
+npm run dev
+```
+
+Production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+Lint:
+
+```bash
+npm run lint
+```
